@@ -1,7 +1,7 @@
 # Security
 
 This project is a portfolio demo: a public, authentication-free web service that anyone on the internet can use
-to upload a CSV and get a validation report. It is meant to run on a single laptop, exposed through a Cloudflare
+to upload a CSV and get a validation report. The live demo runs on a single VPS, exposed through a Cloudflare
 Tunnel. This document describes the threat model, what is deliberately open, the safeguards in place, the issues a
 pre-launch self-review found and how each was fixed, and the risks that are accepted.
 

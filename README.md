@@ -9,9 +9,13 @@ The whole system runs locally with Docker Compose. Object storage (MinIO), the q
 which speaks the SQS API) and Postgres stand in for S3, SQS and a managed database. The Go code uses the AWS SDK
 against standard S3 and SQS APIs, so only endpoints and credentials would change in a cloud deployment.
 
+> **About this repository:** this is a public demonstration version of a system I built at the request of a church client.
+> The client's version came first and is private. It saw little use, because the client adopted other solutions.
+> No client data is included here.
+
 **Live demo:** [files.paulofsantos.com](https://files.paulofsantos.com). Download the sample CSV there, upload it
-and watch it being processed. The demo runs on a laptop behind a Cloudflare Tunnel, so it may be offline at times;
-uploads are limited to 50 MB and deleted after 24 hours.
+and watch it being processed. The demo runs on a VPS behind a Cloudflare Tunnel; uploads
+are limited to 50 MB and deleted after 24 hours.
 
 ## Architecture
 
